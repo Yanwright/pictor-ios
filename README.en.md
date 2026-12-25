@@ -8,7 +8,7 @@
 
 <p align="center"><a href="README.md">中文 ›</a></p>
 
-The Mac app lives in [Alterwise/pictor](https://github.com/Alterwise/pictor). iOS doesn't let an app capture other apps, so this one starts where the system screenshot ends.
+The Mac app lives in [Yanwright/pictor](https://github.com/Yanwright/pictor). iOS doesn't let an app capture other apps, so this one starts where the system screenshot ends.
 
 It isn't on the App Store yet. To use it, build it with Xcode as described below.
 

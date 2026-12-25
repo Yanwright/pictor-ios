@@ -24,7 +24,7 @@ enum SampleImages {
                 (t("扫下面的码看源代码", "Scan the code below for the source"), true),
             ]
             for (text, mine) in messages { y = bubble(text, mine: mine, y: y) + 14 }
-            if let qr = qrCode("https://github.com/Alterwise/pictor") {
+            if let qr = qrCode("https://github.com/Yanwright/pictor") {
                 UIImage(cgImage: qr).draw(in: CGRect(x: size.width - 16 - 150, y: y, width: 150, height: 150))
             }
         }.cgImage

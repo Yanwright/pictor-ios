@@ -8,7 +8,7 @@
 
 <p align="center"><a href="README.en.md">English ›</a></p>
 
-Mac 版在 [Alterwise/pictor](https://github.com/Alterwise/pictor)。iOS 不允许 App 截别的 App 的屏，所以这里不管截图，只管截完之后的事。
+Mac 版在 [Yanwright/pictor](https://github.com/Yanwright/pictor)。iOS 不允许 App 截别的 App 的屏，所以这里不管截图，只管截完之后的事。
 
 还没上架 App Store，要用的话自己拿 Xcode 编译，步骤在下面。
 
